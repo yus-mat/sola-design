@@ -316,7 +316,27 @@
       "950": { "value": "#0e2d3e", "type": "color" }
     }
   },
+  "alpha": {
+    "black": {
+      "4":  { "value": "rgba(0,0,0,0.04)", "type": "color", "description": "Black at 4% opacity — disabled surfaces" },
+      "8":  { "value": "rgba(0,0,0,0.08)", "type": "color", "description": "Black at 8% opacity — hover state" },
+      "12": { "value": "rgba(0,0,0,0.12)", "type": "color", "description": "Black at 12% opacity — pressed / focus state" },
+      "16": { "value": "rgba(0,0,0,0.16)", "type": "color", "description": "Black at 16% opacity — selected state" },
+      "24": { "value": "rgba(0,0,0,0.24)", "type": "color", "description": "Black at 24% opacity — subtle overlay" },
+      "32": { "value": "rgba(0,0,0,0.32)", "type": "color", "description": "Black at 32% opacity — medium overlay" },
+      "48": { "value": "rgba(0,0,0,0.48)", "type": "color", "description": "Black at 48% opacity — strong overlay" }
+    },
+    "white": {
+      "4":  { "value": "rgba(255,255,255,0.04)", "type": "color", "description": "White at 4% opacity — disabled surfaces (dark mode)" },
+      "8":  { "value": "rgba(255,255,255,0.08)", "type": "color", "description": "White at 8% opacity — hover state (dark mode)" },
+      "12": { "value": "rgba(255,255,255,0.12)", "type": "color", "description": "White at 12% opacity — pressed / focus state (dark mode)" },
+      "16": { "value": "rgba(255,255,255,0.16)", "type": "color", "description": "White at 16% opacity — selected state (dark mode)" },
+      "24": { "value": "rgba(255,255,255,0.24)", "type": "color", "description": "White at 24% opacity — subtle overlay (dark mode)" },
+      "32": { "value": "rgba(255,255,255,0.32)", "type": "color", "description": "White at 32% opacity — medium overlay (dark mode)" },
+      "48": { "value": "rgba(255,255,255,0.48)", "type": "color", "description": "White at 48% opacity — strong overlay (dark mode)" }
+    }
+  },
   "$metadata": {
-    "tokenSetOrder": ["raw"]
+    "tokenSetOrder": ["raw", "alpha"]
   }
 }

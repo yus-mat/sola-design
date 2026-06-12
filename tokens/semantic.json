@@ -29,6 +29,17 @@
         "default": { "value": "{raw.white}",    "type": "color" },
         "hover":   { "value": "{raw.gray.100}", "type": "color" },
         "pressed": { "value": "{raw.gray.200}", "type": "color" }
+      },
+      "action-state": {
+        "hover":    { "value": "{alpha.black.8}",  "type": "color", "description": "Interactive element hover — layer on top of base color" },
+        "pressed":  { "value": "{alpha.black.12}", "type": "color", "description": "Interactive element pressed / mousedown" },
+        "focus":    { "value": "{alpha.black.12}", "type": "color", "description": "Interactive element keyboard focus background" },
+        "selected": { "value": "{alpha.black.16}", "type": "color", "description": "Interactive element selected / active state" },
+        "disabled": { "value": "{alpha.black.4}",  "type": "color", "description": "Interactive element disabled state" }
+      },
+      "overlay": {
+        "subtle": { "value": "{alpha.black.24}", "type": "color", "description": "Overlay for drawers, tooltips, popovers" },
+        "strong": { "value": "{alpha.black.48}", "type": "color", "description": "Overlay for modals, document preview backdrop" }
       }
     },
     "text": {
@@ -86,6 +97,17 @@
         "default": { "value": "{raw.gray.950}", "type": "color" },
         "hover":   { "value": "{raw.gray.900}", "type": "color" },
         "pressed": { "value": "{raw.gray.800}", "type": "color" }
+      },
+      "action-state": {
+        "hover":    { "value": "{alpha.white.8}",  "type": "color", "description": "Interactive element hover — layer on top of base color (dark mode)" },
+        "pressed":  { "value": "{alpha.white.12}", "type": "color", "description": "Interactive element pressed / mousedown (dark mode)" },
+        "focus":    { "value": "{alpha.white.12}", "type": "color", "description": "Interactive element keyboard focus background (dark mode)" },
+        "selected": { "value": "{alpha.white.16}", "type": "color", "description": "Interactive element selected / active state (dark mode)" },
+        "disabled": { "value": "{alpha.white.4}",  "type": "color", "description": "Interactive element disabled state (dark mode)" }
+      },
+      "overlay": {
+        "subtle": { "value": "{alpha.white.24}", "type": "color", "description": "Overlay for drawers, tooltips, popovers (dark mode)" },
+        "strong": { "value": "{alpha.white.48}", "type": "color", "description": "Overlay for modals, document preview backdrop (dark mode)" }
       }
     },
     "text": {
